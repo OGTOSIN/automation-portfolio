@@ -2,7 +2,7 @@
 
 Oluwatosin Oguntoyinbo, AI automation trainee. Working automations built during the CareerEx AI Automation Engineering programme (2026), using n8n, Make, the Gemini API, webhooks, JSON and Python. Rules handle the predictable work. AI is used where reading and judgment are needed, and a person keeps the final decision.
 
-## Capstone (its own repository)
+## Latest Automation
 
 School Fees Billing and Receipts: a self hosted n8n workflow for a school bursary. https://github.com/ogtosin/school-fees-automation-n8n
 
@@ -20,4 +20,4 @@ Self hosted n8n, Claude Code, and MCP connectors to Google Drive, Gmail, Canva a
 
 ## Contact
 
-LinkedIn: https://www.linkedin.com/in/ogtosin
+LinkedIn: https://www.linkedin.com/in/tosinthrives
