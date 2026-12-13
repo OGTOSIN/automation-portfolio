@@ -1,0 +1,66 @@
+[
+  {
+    "city": "Lagos",
+    "temperature_c": 27.7,
+    "wind_kmh": 4.7,
+    "humidity_pct": 85,
+    "time": "2026-10-17T19:30",
+    "status": "Mild"
+  },
+  {
+    "city": "Abuja",
+    "temperature_c": 23.3,
+    "wind_kmh": 2.9,
+    "humidity_pct": 98,
+    "time": "2026-10-17T19:30",
+    "status": "Mild"
+  },
+  {
+    "city": "Kano",
+    "temperature_c": 29.8,
+    "wind_kmh": 5.9,
+    "humidity_pct": 43,
+    "time": "2026-10-17T19:30",
+    "status": "Mild"
+  },
+  {
+    "city": "Port Harcourt",
+    "temperature_c": 25.4,
+    "wind_kmh": 4.6,
+    "humidity_pct": 96,
+    "time": "2026-10-17T19:30",
+    "status": "Mild"
+  },
+  {
+    "city": "Ibadan",
+    "temperature_c": 24.5,
+    "wind_kmh": 4.7,
+    "humidity_pct": 96,
+    "time": "2026-10-17T19:30",
+    "status": "Mild"
+  },
+  {
+    "city": "Enugu",
+    "temperature_c": 25.4,
+    "wind_kmh": 7.4,
+    "humidity_pct": 92,
+    "time": "2026-10-17T19:30",
+    "status": "Mild"
+  },
+  {
+    "city": "Kaduna",
+    "temperature_c": 25.4,
+    "wind_kmh": 1.5,
+    "humidity_pct": 80,
+    "time": "2026-10-17T19:30",
+    "status": "Mild"
+  },
+  {
+    "city": "Maiduguri",
+    "temperature_c": 28.6,
+    "wind_kmh": 5.2,
+    "humidity_pct": 45,
+    "time": "2026-10-17T19:30",
+    "status": "Mild"
+  }
+]
